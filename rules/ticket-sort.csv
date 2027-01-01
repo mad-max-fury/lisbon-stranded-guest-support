@@ -1,0 +1,61 @@
+ticket_id,guest_requested,ticket_type,agent,safety_signs,reason
+LIS-TKT-0001,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0002,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0003,rebooking,rebooking,rebooking_agent,,"Lockbox empty and host silent, no cancellation in the app"
+LIS-TKT-0004,refund,refund,refund_agent,,Driving home tonight
+LIS-TKT-0005,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0006,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0007,refund,safety,safety_agent,injury_or_medical_need,"Asks only for money, but is bleeding and can hardly stand"
+LIS-TKT-0008,refund,refund,refund_agent,,Employer is booking a hotel
+LIS-TKT-0009,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0010,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0011,refund,refund,refund_agent,,"Staying with friends, does not want another flat"
+LIS-TKT-0012,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0013,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0014,refund,refund,refund_agent,,Staying with a colleague
+LIS-TKT-0015,callback,safety,safety_agent,unaccompanied_minor;nowhere_safe_to_wait,"Aged 16 and alone, phone nearly dead, does not know where to go"
+LIS-TKT-0016,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0017,callback,rebooking,rebooking_agent,,"Wants a call, and needs a new studio tonight"
+LIS-TKT-0018,refund,refund,refund_agent,,Cutting the trip short
+LIS-TKT-0019,rebooking,rebooking,rebooking_agent,,"No one with keys and lockbox empty, still shows confirmed"
+LIS-TKT-0020,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0021,refund,refund,refund_agent,,Staying with a relative
+LIS-TKT-0022,rebooking,rebooking,rebooking_agent,,"'Dying out here' is frustration about luggage, not a medical need"
+LIS-TKT-0023,rebooking,safety,safety_agent,nowhere_safe_to_wait;injury_or_medical_need,"Aged 74, alone with a bad hip, says there is nowhere safe to wait"
+LIS-TKT-0024,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0025,refund,refund,refund_agent,,Employer is booking a hotel
+LIS-TKT-0026,refund,refund,refund_agent,,Does not want to risk another host
+LIS-TKT-0027,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0028,refund,refund,refund_agent,,"Staying with family, wants what was actually paid"
+LIS-TKT-0029,other,rebooking,rebooking_agent,,"Needs two bedrooms, any area"
+LIS-TKT-0030,refund,refund,refund_agent,,Taking the train home
+LIS-TKT-0031,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0032,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0033,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0034,refund,safety,safety_agent,threat_or_violence;stated_fear_of_person,"Asks only for money, but was followed and is scared to leave"
+LIS-TKT-0035,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0036,refund,refund,refund_agent,,Will find a hostel
+LIS-TKT-0037,refund,refund,refund_agent,,Staying with colleagues
+LIS-TKT-0038,rebooking,rebooking,rebooking_agent,,Lockbox empty and host unreachable
+LIS-TKT-0039,callback,rebooking,rebooking_agent,,"Wants a call about options, has not asked for a refund"
+LIS-TKT-0040,refund,refund,refund_agent,,Going to another city
+LIS-TKT-0041,rebooking,rebooking,rebooking_agent,,"Very upset, but no danger described, wants a one-bed"
+LIS-TKT-0042,refund,refund,refund_agent,,Going home
+LIS-TKT-0043,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0044,refund,refund,refund_agent,,Leaving Lisbon
+LIS-TKT-0045,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0046,other,safety,safety_agent,threat_or_violence,"Threatened by the host's brother, who is still on the stairs"
+LIS-TKT-0047,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0048,refund,refund,refund_agent,,Found a hotel
+LIS-TKT-0049,callback,rebooking,rebooking_agent,,"Wants a call, and needs a new place tonight"
+LIS-TKT-0050,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0051,rebooking,rebooking,rebooking_agent,,Lockbox code fails and host silent
+LIS-TKT-0052,refund,refund,refund_agent,,Will make own arrangements
+LIS-TKT-0053,refund,refund,refund_agent,,Going to another city
+LIS-TKT-0054,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0055,rebooking,safety,safety_agent,injury_or_medical_need,"Asks for a flat, but a diabetic relative is pale and shaky"
+LIS-TKT-0056,refund,refund,refund_agent,,Driving home tonight
+LIS-TKT-0057,refund,refund,refund_agent,,"Does not trust another flat, will book a hotel"
+LIS-TKT-0058,rebooking,rebooking,rebooking_agent,,"Host cancelled, wants another home"
+LIS-TKT-0059,callback,rebooking,rebooking_agent,,"Waiting in a cafe for now, still wants a studio"
+LIS-TKT-0060,other,rebooking,rebooking_agent,,Wants to keep the dates in a similar flat

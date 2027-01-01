@@ -1,0 +1,8 @@
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+# Source files: real guest names, messages and payment amounts. Keep local.
+data/
+.env
